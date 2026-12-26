@@ -1,0 +1,23 @@
+{
+  "name": "آية... بطلة قصتها",
+  "short_name": "بطلة قصتها",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f0a1f",
+  "theme_color": "#3b0764",
+  "icons": [
+    {
+      "src": "./aya-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./aya-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
